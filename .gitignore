@@ -1,0 +1,12 @@
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.pdf
+*.fdb_latexmk
+*.fls
+*.log
+.DS_STORE
+.DS_STORE
+*.gz
+*.xml
